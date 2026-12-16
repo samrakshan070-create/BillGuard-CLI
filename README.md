@@ -10,3 +10,5 @@ A lightweight, zero-dependency Python CLI tool for automated accounts payable (A
 ## Quick Start
 ```bash
 python billguard.py sample_invoices.csv
+## Sample Output
+![BillGuard-CLI Audit Report](demo.png)
